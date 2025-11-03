@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Game Zone</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #1c1c1c;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #292929;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      color: #ffcc00;
+    }
+    .games {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 30px;
+      gap: 20px;
+    }
+    .game-card {
+      background: #2e2e2e;
+      border-radius: 10px;
+      padding: 10px;
+      width: 200px;
+      text-align: center;
+      transition: 0.3s;
+    }
+    .game-card:hover {
+      transform: scale(1.05);
+      background: #3a3a3a;
+    }
+    .game-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    a {
+      color: #ffcc00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 My Game Zone</h1>
+</header>
+
+<div class="games">
+  <div class="game-card">
+    <img src="game1-thumbnail.jpg" alt="Game 1">
+    <h3>Jump Runner</h3>
+    <a href="game1.html">Play Now</a>
+  </div>
+
+  <!-- Pwede ka magdagdag pa ng ibang game cards -->
+</div>
+
+</body>
+</html>
